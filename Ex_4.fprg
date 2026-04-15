@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Ex_4"/>
+        <attribute name="authors" value="I1HN"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-15 08:50:00 "/>
+        <attribute name="created" value="STFITjtFQ0U0MzZTRU5BSTEzOzIwMjYtMDQtMTU7IjA4OjQ1OjI3ICI7MjMwMw=="/>
+        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTEzOzIwMjYtMDQtMTU7IjA4OjQ4OjU0ICI7MTtJMUhOO0VDRTQzNlNFTkFJMTM7MjAyNi0wNC0xNTsiMDg6Mzc6NDUgIjs0Nzc3"/>
+        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTEzOzIwMjYtMDQtMTU7IjA4OjUwOjAwICI7MTsyMzk4"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="senha, confiSenha" type="String" array="False" size=""/>
+            <output expression="&quot;Cadastre uma senha&quot;" newline="True"/>
+            <input variable="senha"/>
+            <output expression="&quot;Confirme sua senha&quot;" newline="True"/>
+            <input variable="confiSenha"/>
+            <if expression="senha = confiSenha">
+                <then>
+                    <output expression="&quot;Acesso permitido&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Senha incorreta&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
