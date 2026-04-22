@@ -1,12 +1,8 @@
-let altura = Number (prompt ("Digite a altura em metros:"));
+let senha = prompt("Cadastre uma senha");
+let confiSenha = prompt("Confirme sua senha");
 
-if (isNaN(altura)) {
-    alert("Digite um número válido.")
+if (senha === confiSenha) {
+    alert("Acesso permitido");
 } else {
-    if (altura >= 1.40) {
-        alert("Você pode entrar no brinquedo.")
-    } else {
-        alert("Você não pode entrar no brinquedo.")
-    }
-    
+    alert("Senha incorreta");
 }
